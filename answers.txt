@@ -1,0 +1,16 @@
+SELECT AVG(energy), AVG(valence), AVG(danceability) FROM songs;
++-------------+--------------+-------------------+
+| AVG(energy) | AVG(valence) | AVG(danceability) |
++-------------+--------------+-------------------+
+| 0.65906     | 0.484443     | 0.71646           |
++-------------+--------------+-------------------+
+
+Listener prefers lively, energetic songs
+The Listener maintains an equal liking for both sad,dark and joyful,lighter songs
+A high danceability AVG indicates the listener leans towards songs with good rhythm and regularity
+this listeners audio aura can be summerised as lively, emotionally balanced and rhythmic
+
+
+Only looking at averages does not allow us to to take into account changes in their musical preferences due to subleties like mood changes and song popularity cahnges throught the year.
+It does however provide a broad understanding of music preferences.
+To improve on this we could look into time-based analyisis to account for mood changes, and change to weighted averages based on the number of times a song is played for a more representitive aura.
