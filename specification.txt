@@ -1,0 +1,21 @@
+HTML Tags Used:
+1. <html> - Defines the beginning of the HTML document.
+2. <head> - Contains meta information and links to external resources like CSS and JS files.
+3. <meta> - Provides metadata about the HTML document (e.g., character set, viewport settings).
+4. <link> - Links external stylesheets to the document.
+5. <script> - Embeds JavaScript code or links to an external JS file.
+6. <nav> - Defines the navigation bar of the website.
+7. <a> - Creates hyperlinks for navigation.
+8. <section> - Represents sections of the document (e.g., About, Journey, Contact).
+9. <button> - Defines a clickable button used for interaction.
+10. <footer> - Contains footer content, typically information about the website.
+
+CSS Properties Used:
+1. font-size - Adjusts the font size of text.
+2. background-color - Sets the background color of an element.
+3. padding - Defines space between an element's content and its border.
+4. color - Sets the color of text.
+5. border-radius - Rounds the corners of elements like buttons and sections.
+
+JavaScript and Bootstrap Usage:
+JavaScript was used to add interactivity to the site by creating an alert for the "Learn More" button and implementing smooth scrolling for navigation links. Bootstrap was used to create a responsive, styled layout with its predefined classes for components such as the navbar, buttons, and grid system.
