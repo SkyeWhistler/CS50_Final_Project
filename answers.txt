@@ -1,0 +1,11 @@
+sort1 uses: Bubble
+
+How do you know?: for sorted txt - fastest real time
+
+sort2 uses: merge
+
+How do you know?: for reversed txt - fastest compared to other to other sorting programs
+
+sort3 uses: selection
+
+How do you know?: slowest sorting program in all txts
