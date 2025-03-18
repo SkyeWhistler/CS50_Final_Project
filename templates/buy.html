@@ -1,0 +1,25 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Buy
+{% endblock %}
+
+{% block main %}
+    <h2 class="card-title p-5">Buy Stock Shares</h2>
+    <form action="/buy" method="POST">
+        <div class="mb-3">
+            <input list="stocks" class="form-control mx-auto w-25" name="symbol" placeholder="Select or Type a Stock" required>
+            <datalist id="stocks">
+                {% for stock in stocks %}
+                    <option value="{{ stock['symbol'] }}">
+                {% endfor %}
+            </datalist>
+        </div>
+
+        <div class="mb-3">
+            <input autocomplete="off" class="form-control mx-auto w-25" name="shares" placeholder="Shares"
+                type="number" required>
+        </div>
+        <button class="btn btn-primary p-2" style="width:20%" type="submit">Buy</button>
+    </form>
+{% endblock %}
