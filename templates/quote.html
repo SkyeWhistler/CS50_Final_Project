@@ -1,0 +1,25 @@
+<!-- <form action="/quote" method="post">
+    <div>
+      <label for="symbol">Symbol</label>
+      <input type="text" name="symbol" placeholder="Enter stock symbol">
+    </div>
+    <button type="submit">Get Quote</button>
+  </form> -->
+
+<!-- 'Quote' Page -->
+
+{% extends "layout.html" %}
+
+{% block title %}
+    Quote
+{% endblock %}
+
+{% block main %}
+    <form action="/quote" method="post">
+        <div class="mb-3">
+            <label class="mb-3 fw-bold" for="quote">Stock Quote</label>
+            <input class="form-control mx-auto w-auto mb-3" id="symbol" name="symbol" placeholder="Example: NFLX" required>
+            <button class="btn btn-primary btn-sm" type="submit">Quote</button>
+        </div>
+    </form>
+{% endblock %}
