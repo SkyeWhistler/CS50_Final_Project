@@ -1,0 +1,25 @@
+<!-- handle game end states/losing screen  -->
+{% extends "base.html" %}
+
+{% block content %}
+<div class="centered-content text-center">
+    <h1 class="mb-4">Game Over!</h1>
+    <h2 class="mb-3">The word was: <strong>{{ word }}</strong></h2>
+    <p class="mb-4">{{ message }}</p>
+
+    <!-- Retry Button -->
+    <form method="POST" action="{{ url_for('new_game') }}">
+        <button type="submit" class="btn btn-danger btn-lg">Try Again</button>
+    </form>
+
+    <!-- Optionally, show a message -->
+    <p class="mt-4">Better luck next time! Try again!</p>
+</div>
+
+<!-- Animation for losing effect -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.body.style.backgroundColor = "#EF0107"; // Red background for game over
+    });
+</script>
+{% endblock %}

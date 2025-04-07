@@ -1,0 +1,32 @@
+<!--
+ At the start, the game stores a hint for the word.
+If the player clicks "Get a Hint", the hint.html page is shown.
+The game remembers if the hint was used, so players can’t spam it.
+The hint can be a definition or the first letter of the word. -->
+{% extends "base.html" %}
+
+{% block title %}Hangman Game - Hint{% endblock %}
+
+{% block content %}
+    <h2>Word: {{ word }}</h2>
+    <p>Attempts Remaining: {{ attempts }}</p>
+
+    <div class="hint">
+        {% if message %}
+            <p>{{ message }}</p>
+        {% endif %}
+    </div>
+
+    <form method="POST" action="/">
+        <button type="submit" name="hint" class="hint-button">Get a Hint</button>
+    </form>
+
+    <form method="POST" action="/">
+        <label for="letter">Guess a letter:</label>
+        <input type="text" id="letter" name="letter" maxlength="1" required>
+        <button type="submit">Guess</button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('index') }}">Restart Game</a>
+{% endblock %}
