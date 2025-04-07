@@ -1,0 +1,3 @@
+flask # webframework for python
+requests # allows fetching word hints from API
+jinja2 #templating engine

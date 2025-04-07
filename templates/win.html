@@ -1,0 +1,21 @@
+<!-- handle game end states/win screen. -->
+
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="centered-content text-center">
+        <h1 class="mb-4">Congratulations!</h1>
+        <h2 class="mb-3">The word was: <strong>{{ word }}</strong></h2>
+        <p class="mb-4">{{ message }}</p>
+
+        <!-- Button to start a new game -->
+        <form method="POST" action="{{ url_for('new_game') }}">
+            <button type="submit" class="btn btn-success btn-lg">Start New Game</button>
+        </form>
+
+        <!-- show message -->
+        <p class="mt-4">Great job! Want to try another word?</p>
+    </div>
+
+
+{% endblock %}

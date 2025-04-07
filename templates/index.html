@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Executioner's Riddle</h1>
+
+        <!-- Display the word with guessed letters and underscores -->
+        <h2 class="text-center mb-3">Word: {{ word }}</h2>
+        <h5 class="text-center mb-3">Remaining Attempts: {{ attempts }}</h3>
+        <p class="text-center mb-4">{{ message }}</p>
+
+        <!-- Canvas element to draw the hangman -->
+        <canvas id="hangmanCanvas" width="300" height="300" class="mx-auto d-block mb-4" style="border: 1px solid white;"></canvas>
+
+        <!-- Form for entering a guess -->
+        <form method="POST" class="d-flex justify-content-center">
+            <input type="text" name="letter" maxlength="1" placeholder="Guess a letter" class="form-control guess-input w-auto me-2" required autofocus>
+            <button type="submit" class="btn btn-primary">Guess</button>
+        </form>
+
+        <!-- Form for hint button -->
+        <form method="POST" class="d-flex justify-content-center mt-3">
+            <button type="submit" name="hint" class="btn btn-warning">Get a Hint</button>
+        </form>
+    </div>
+
+    <!-- Pass the remaining attempts from Flask to JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const attemptsLeft = {{ attempts }};
+            console.log("Initial attempts left:", attemptsLeft);
+
+            // Make sure drawHangman is defined
+            if (typeof drawHangman === "function") {
+                drawHangman(attemptsLeft);
+            } else {
+                console.error("drawHangman function is not defined");
+            }
+        });
+    </script>
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
